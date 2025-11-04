@@ -1,0 +1,16 @@
+{
+  "name": "Web to Figma Converter",
+  "id": "1234567890",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "editorType": [
+    "figma"
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "*"
+    ],
+    "reasoning": "This plugin needs to fetch web pages from any user-specified URL and download images/fonts from those pages to convert them into Figma designs. It also connects to a local development server (localhost:3000) for web scraping functionality."
+  }
+}
